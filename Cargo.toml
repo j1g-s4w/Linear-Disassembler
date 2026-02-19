@@ -1,0 +1,10 @@
+[package]
+name = "linear_disassembler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+capstone = "0.14"
+object = "0.38"
+anyhow = "1.0.100"
+
